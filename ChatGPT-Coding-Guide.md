@@ -1036,7 +1036,7 @@ MD5 や SHA-1 は衝突攻撃が実用化されており、セキュリティ要
 	    System.out.println("User logged in: " + userId);
 	}
 
-•	✅ 良い例
+### •	✅ 良い例
 	import org.slf4j.Logger;
 	import org.slf4j.LoggerFactory;
 	import java.time.Instant;
@@ -1054,10 +1054,10 @@ MD5 や SHA-1 は衝突攻撃が実用化されており、セキュリティ要
 	        logger.info(jsonLog);
 	    }
 	}
-o	JSON 形式など構造化ログにすることで、SIEM やログ解析ツールと連携しやすくなります。
+* 	JSON 形式など構造化ログにすることで、SIEM やログ解析ツールと連携しやすくなります。
  
 
-📝 まとめ
+# 📝 まとめ
 •	本ガイドは、JPCERT/CC の「Java コーディアリングスタンダード CERT/Oracle 版」に基づき、各章ごとにルール ID・タイトル、解説、悪い例、良い例をまとめたものです。
 •	実際のプロジェクトでは、以下のポイントを参考にしつつ、チームのコーディング規約に落とし込み、CI／静的解析ツール（FindBugs/SpotBugs, PMD, SonarQube など）と組み合わせて自動チェックを行うとより効果的です。
 1.	入力値検証（IDS）：すべての外部入力を検証・正規化・無害化する。
